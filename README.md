@@ -3,7 +3,7 @@
 - Sou um profissional que se apaixona pelo universo dos dados a cada dia. Com experiência nas áreas de **Regulação de Vagas**, **Central de Vagas** e **Compras Públicas**, meu objetivo é transformar dados brutos em mecanismos estratégicos que fundamentem tomadas de decisão precisas e impulsionem a eficiência operacional.
 
 ## 🚀 Em Aprendizado Contínuo
-Estou expandindo meu conjunto de ferramentas para análise de dados com foco em transição de carreira e excelência operacional. Atualmente, estou focado em:
+- Estou expandindo meu conjunto de ferramentas para análise de dados com foco em transição de carreira e excelência operacional. Atualmente, estou focado em:
 
 ![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white )
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54 ) 
